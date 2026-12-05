@@ -4,7 +4,7 @@
 
 **AI-powered pull request reviews — automatic, inline, and instant.**
 
-[![Website](https://img.shields.io/badge/Website-revyn--dev.vercel.app-black?style=flat-square)](https://revyn-dev.vercel.app)
+[![Website](https://img.shields.io/badge/Website-revyn--review.vercel.app-black?style=flat-square)](https://revyn-review.vercel.app)
 [![GitHub App](https://img.shields.io/badge/GitHub%20App-Install-181717?style=flat-square&logo=github)](https://github.com/apps/revyn-dev)
 
 </div>
